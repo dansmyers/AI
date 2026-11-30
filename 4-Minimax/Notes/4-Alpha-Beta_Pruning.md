@@ -16,9 +16,9 @@ The figure above shows the abstract game tree from the previous note in a partia
 
 - The root node is therefore guaranteed to achieve a result of **at least** 6 through its left subtree. There might be a better result available through one of the other subtrees - we don't know yet!
 
-- The central subtree is partially evaluated. The min node there has identified a value of 4 through its left subtree. Therefore, this node is guaranteed a result of **at most** 4. There might be a lower value available through the other subtree, but the min node won't select it yields a value lower than 4.
+- The central subtree is partially evaluated. The min node there has identified a value of 4 through its left subtree. Therefore, this node is guaranteed a result of **at most** 4. There might be a lower value available through the other subtree, but the min node will only select it if it yields a value lower than 4.
 
-Now think about the relationship between the root and the cental min node. The root wants to maximize and is guaranteed at least 6, via the result from its left subtree. The central min node will return **at most**, so the root is guaranteed to reject its value. Therefore, *there's no reason to explore the second subtree of the central branch.*
+Now think about the relationship between the root and the cental min node. The root wants to maximize and is guaranteed at least 6, via the result from its left subtree. The central min node will return **at most 4**, so the root is guaranteed to reject its value. Therefore, *there's no reason to explore the second subtree of the central branch.*
 
 ## Algorithm
 
